@@ -1976,18 +1976,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cherrystudio/embedjs-interfaces@npm:0.1.30":
-  version: 0.1.30
-  resolution: "@cherrystudio/embedjs-interfaces@npm:0.1.30"
-  dependencies:
-    "@langchain/core": "npm:^0.3.26"
-    debug: "npm:^4.4.0"
-    md5: "npm:^2.3.0"
-    uuid: "npm:^11.0.3"
-  checksum: 10c0/1d0eca816d89df25adfa15eb0b6ce67e8b3446966886c4e5e84f4c657daf3b5cad728c953479e8f317136a3c86ca512ebf13ceb070462da733eaab02937bc460
-  languageName: node
-  linkType: hard
-
 "@cherrystudio/embedjs-interfaces@npm:0.1.31":
   version: 0.1.31
   resolution: "@cherrystudio/embedjs-interfaces@npm:0.1.31"
@@ -2000,15 +1988,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cherrystudio/embedjs-libsql@npm:^0.1.31":
-  version: 0.1.31
-  resolution: "@cherrystudio/embedjs-libsql@npm:0.1.31"
+"@cherrystudio/embedjs-libsql@npm:^0.1.32":
+  version: 0.1.32
+  resolution: "@cherrystudio/embedjs-libsql@npm:0.1.32"
   dependencies:
-    "@cherrystudio/embedjs-interfaces": "npm:0.1.30"
-    "@cherrystudio/embedjs-utils": "npm:0.1.30"
+    "@cherrystudio/embedjs-interfaces": "npm:0.1.31"
+    "@cherrystudio/embedjs-utils": "npm:0.1.31"
     "@libsql/client": "npm:^0.14.0"
     debug: "npm:^4.4.0"
-  checksum: 10c0/248453e07b7ff1661f18213f69d74a0ab2e5d722d3ae5409240fd38cf3c263da5c8a224635f6ec4cf823cdaa91846ba0f4890d64872133950810afcfd8512498
+  checksum: 10c0/ef55605032886c4f94c19525dc3ab9d166ce88d11f3d5f9ba2494f2591723adaa75cd515375ff78242c0581e027cafeec4a070f708997bef0eab1f0f30306462
   languageName: node
   linkType: hard
 
@@ -2142,15 +2130,6 @@ __metadata:
     "@langchain/openai": "npm:^0.3.16"
     debug: "npm:^4.4.0"
   checksum: 10c0/2fb50cbdd0f226c5be34ed5fc8b34f544cff17e3b1a295cba26404d327e08a369af30dd73f18632d8855adbaa063c3e14033cda1795a17b883d248d43feae0d1
-  languageName: node
-  linkType: hard
-
-"@cherrystudio/embedjs-utils@npm:0.1.30":
-  version: 0.1.30
-  resolution: "@cherrystudio/embedjs-utils@npm:0.1.30"
-  dependencies:
-    "@cherrystudio/embedjs-interfaces": "npm:0.1.30"
-  checksum: 10c0/1bd6151a69b6e4db6c93528622ff4f7834f80834681f28758d19f9780e8da36f29c21737d49809021ba5b6b1127dd7d2891e26864e2d696f83f577966d1cbf2c
   languageName: node
   linkType: hard
 
@@ -8395,7 +8374,7 @@ __metadata:
     "@aws-sdk/client-bedrock-runtime": "npm:^3.840.0"
     "@aws-sdk/client-s3": "npm:^3.840.0"
     "@cherrystudio/embedjs": "npm:^0.1.31"
-    "@cherrystudio/embedjs-libsql": "npm:^0.1.31"
+    "@cherrystudio/embedjs-libsql": "npm:^0.1.32"
     "@cherrystudio/embedjs-loader-csv": "npm:^0.1.31"
     "@cherrystudio/embedjs-loader-image": "npm:^0.1.31"
     "@cherrystudio/embedjs-loader-markdown": "npm:^0.1.31"
