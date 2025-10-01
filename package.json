@@ -70,16 +70,16 @@
     "prepare": "git config blame.ignoreRevsFile .git-blame-ignore-revs && husky"
   },
   "dependencies": {
-    "@libsql/client": "0.14.0",
-    "@libsql/win32-x64-msvc": "^0.4.7",
+    "@libsql/client": "0.15.15",
+    "@libsql/win32-x64-msvc": "^0.5.22",
     "@strongtz/win32-arm64-msvc": "^0.4.7",
     "graceful-fs": "^4.2.11",
-    "jsdom": "26.1.0",
+    "jsdom": "27.0.0",
     "node-stream-zip": "^1.15.0",
-    "officeparser": "^4.2.0",
+    "officeparser": "^5.2.1",
     "os-proxy-config": "^1.1.2",
-    "selection-hook": "^1.0.11",
-    "turndown": "7.2.0"
+    "selection-hook": "^1.0.12",
+    "turndown": "7.2.1"
   },
   "devDependencies": {
     "@agentic/exa": "^7.3.3",
